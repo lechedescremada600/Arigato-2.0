@@ -1,0 +1,127 @@
+{
+  "month": 1,
+  "title": "Mes 1: Escritura, Saludos, Números y Vida Diaria",
+  "vocab": {
+    "Semana 1 — Saludos y Personas": [
+      ["わたし", "watashi", "yo", "わたし は がくせい です。"],
+      ["あなた", "anata", "tú / usted", "あなた は せんせい です か。"],
+      ["ひと", "hito", "persona", "あの ひと は せんせい です。"],
+      ["せんせい", "sensei", "profesor / maestro", "たなかさん は せんせい です。"],
+      ["がくせい", "gakusei", "estudiante", "わたし は がくせい です。"],
+      ["かいしゃいん", "kaishain", "empleado de oficina", "ちち は かいしゃいん です。"],
+      ["ともだち", "tomodachi", "amigo", "あの ひと は わたし の ともだち です。"],
+      ["なまえ", "namae", "nombre", "なまえ は カルロス です。"],
+      ["にほん", "Nihon", "Japón", "わたし は にほん が すき です。"],
+      ["メキシコ", "Mekishiko", "México", "わたし は メキシコじん です。"],
+      ["おはよう", "ohayō", "buenos días (casual)", "おはよう！"],
+      ["こんにちは", "konnichiwa", "hola / buenas tardes", "こんにちは、たなかさん。"],
+      ["こんばんは", "konbanwa", "buenas noches (saludo)", "こんばんは。"],
+      ["さようなら", "sayōnara", "adiós", "また あした、さようなら。"],
+      ["ありがとう", "arigatō", "gracias", "ありがとう。"],
+      ["すみません", "sumimasen", "disculpe / perdón", "すみません、コーヒー を ください。"],
+      ["はい", "hai", "sí", "はい、がくせい です。"],
+      ["いいえ", "iie", "no", "いいえ、せんせい じゃありません。"],
+      ["げんき", "genki", "bien / con energía", "わたし は げんき です。"],
+      ["かぞく", "kazoku", "familia", "わたし の かぞく です。"]
+    ],
+    "Semana 2 — Números, Dinero y Objetos": [
+      ["いち", "ichi", "uno", "これ は いち です。"],
+      ["に", "ni", "dos", "コーヒー を ふたつ ください。"],
+      ["さん", "san", "tres", "これ は さん です。"],
+      ["よん", "yon", "cuatro", "これ は よん です。"],
+      ["ご", "go", "cinco", "これ は ご です。"],
+      ["ひゃく", "hyaku", "cien", "これ は ひゃくえん です。"],
+      ["えん", "en", "yen", "パン は ひゃくえん です。"],
+      ["おかね", "okane", "dinero", "おかね が あります。"],
+      ["ほん", "hon", "libro", "これ は わたし の ほん です。"],
+      ["じしょ", "jisho", "diccionario", "それ は にほんご の じしょ です。"],
+      ["ノート", "nōto", "cuaderno", "これ は わたし の ノート です。"],
+      ["ペン", "pen", "pluma / bolígrafo", "それ は わたし の ペン です。"],
+      ["かばん", "kaban", "bolsa / mochila", "かばん に ほん が あります。"],
+      ["かぎ", "kagi", "llave", "かばん に かぎ が あります。"],
+      ["とけい", "tokei", "reloj", "これ は とけい です。"],
+      ["かさ", "kasa", "paraguas", "あれ は わたし の かさ です。"],
+      ["くつ", "kutsu", "zapatos", "この くつ は たかくない です。"],
+      ["スマホ", "sumaho", "smartphone", "これ は わたし の スマホ です。"],
+      ["テレビ", "terebi", "televisión", "へや に テレビ が あります。"],
+      ["きっぷ", "kippu", "boleto / ticket", "きっぷ を ください。"]
+    ],
+    "Semana 3 — Comida, Bebida y Sabores": [
+      ["みず", "mizu", "agua", "みず を ください。"],
+      ["おちゃ", "ocha", "té", "わたし は おちゃ を のみます。"],
+      ["コーヒー", "kōhī", "café", "わたし は コーヒー を のみます。"],
+      ["ジュース", "jūsu", "jugo", "わたし は ジュース が すき です。"],
+      ["ごはん", "gohan", "arroz cocido / comida", "わたし は ごはん を たべます。"],
+      ["パン", "pan", "pan", "わたし は パン を たべます。"],
+      ["にく", "niku", "carne", "わたし は にく を たべます。"],
+      ["さかな", "sakana", "pescado", "にほん の さかな は おいしい です。"],
+      ["たまご", "tamago", "huevo", "わたし は たまご を たべます。"],
+      ["やさい", "yasai", "verduras", "わたし は やさい が すき です。"],
+      ["りんご", "ringo", "manzana", "わたし は りんご を たべます。"],
+      ["すし", "sushi", "sushi", "わたし は すし が すき です。"],
+      ["ラーメン", "rāmen", "ramen", "この ラーメン は たかくない です。"],
+      ["タコス", "takosu", "tacos", "わたし は タコス を たべます。"],
+      ["おいしい", "oishii", "delicioso", "この タコス は おいしい です。"],
+      ["あまい", "amai", "dulce", "この ジュース は あまい です。"],
+      ["からい", "karai", "picante", "この タコス は からい です。"],
+      ["たべる", "taberu", "comer (forma diccionario → たべます)", "わたし は タコス を たべます。"],
+      ["のむ", "nomu", "beber (forma diccionario → のみます)", "わたし は みず を のみます。"],
+      ["すき", "suki", "gustar (adjetivo-na)", "わたし は ラーメン が すき です。"]
+    ],
+    "Semana 4 — Tiempo y Lugares": [
+      ["きょう", "kyō", "hoy", "きょう は がっこう に いきます。"],
+      ["あした", "ashita", "mañana", "あした とうきょう に いきます。"],
+      ["まいにち", "mainichi", "todos los días", "まいにち にほんご を べんきょう します。"],
+      ["あさ", "asa", "mañana (AM)", "あさ コーヒー を のみます。"],
+      ["よる", "yoru", "noche", "よる ごはん を たべます。"],
+      ["いま", "ima", "ahora", "いま カフェ に います。"],
+      ["いえ", "ie", "casa", "いえ に います。"],
+      ["がっこう", "gakkō", "escuela", "わたし は がっこう に いきます。"],
+      ["えき", "eki", "estación (tren)", "あれ は えき です。"],
+      ["みせ", "mise", "tienda", "あの みせ は たかくない です。"],
+      ["コンビニ", "konbini", "tienda de conveniencia", "コンビニ に パン が あります。"],
+      ["カフェ", "kafe", "cafetería", "わたし は カフェ で コーヒー を のみます。"],
+      ["こうえん", "kōen", "parque", "こうえん に こども が います。"],
+      ["へや", "heya", "habitación / cuarto", "へや に ほん が あります。"],
+      ["いく", "iku", "ir (forma diccionario → いきます)", "あした えき に いきます。"],
+      ["あります", "arimasu", "hay / está (objetos y lugares)", "へや に テレビ が あります。"],
+      ["います", "imasu", "hay / está (personas y animales)", "こうえん に こども が います。"]
+    ]
+  },
+  "kanji": [
+    { "char": "一", "reqLesson": "m1_g3", "romaji": "ichi", "on": "イチ", "kun": "ひと(つ)", "es": "uno", "words": ["いち (uno)", "ひとつ (una cosa)"], "hint": "1 trazo horizontal de izquierda a derecha." },
+    { "char": "二", "reqLesson": "u7", "romaji": "ni", "on": "ニ", "kun": "ふた(つ)", "es": "dos", "words": ["に (dos)", "ふたつ (dos cosas)"], "hint": "2 trazos horizontales; el inferior más largo." },
+    { "char": "三", "reqLesson": "m1_g3", "romaji": "san", "on": "サン", "kun": "みっ(つ)", "es": "tres", "words": ["さん (tres)", "みっつ (tres cosas)"], "hint": "3 trazos horizontales; el del medio más corto." },
+    { "char": "百", "reqLesson": "m1_g3", "romaji": "hyaku", "on": "ヒャク", "kun": "—", "es": "cien", "words": ["ひゃくえん (100 yenes)"], "hint": "6 trazos: línea arriba + trazo corto + 白 abajo." },
+    { "char": "円", "reqLesson": "m1_g3", "romaji": "en", "on": "エン", "kun": "まる(い)", "es": "yen", "words": ["ひゃくえん (100 yenes)"], "hint": "4 trazos: marco exterior, vertical central, barra media." },
+    { "char": "本", "reqLesson": "m1_g4", "romaji": "hon", "on": "ホン", "kun": "もと", "es": "libro", "words": ["ほん (libro)", "にほん (Japón)"], "hint": "5 trazos: árbol 木 con una línea horizontal en la base." },
+    { "char": "日", "reqLesson": "m1_g6", "romaji": "nichi / hi", "on": "ニチ", "kun": "ひ", "es": "sol / día", "words": ["にほん (Japón)", "まいにち (todos los días)"], "hint": "4 trazos: rectángulo vertical dividido al centro." },
+    { "char": "人", "reqLesson": "m1_g6", "romaji": "jin / hito", "on": "ジン・ニン", "kun": "ひと", "es": "persona", "words": ["ひと (persona)", "メキシコじん (mexicano)"], "hint": "2 trazos que se apoyan entre sí." }
+  ],
+  "stories": [
+    {
+      "id": "m1_st1",
+      "reqLesson": "m1_g7",
+      "title": "🏫 Mes 1 • En clase (i+1)",
+      "level": "Mes 1 • Nuevo: どうぞ (por favor / adelante)",
+      "lines": [
+        { "jp": "こんにちは。わたし は カルロス です。", "romaji": "Konnichiwa. Watashi wa Karurosu desu.", "es": "Hola. Yo soy Carlos.", "en": "Hello. I am Carlos." },
+        { "jp": "わたし は メキシコじん です。がくせい です。", "romaji": "Watashi wa Mekishikojin desu. Gakusei desu.", "es": "Soy mexicano. Soy estudiante.", "en": "I am Mexican. I am a student." },
+        { "jp": "わたし は すし が すき です。ラーメン も すき です。", "romaji": "Watashi wa sushi ga suki desu. Rāmen mo suki desu.", "es": "Me gusta el sushi. También me gusta el ramen.", "en": "I like sushi. I like ramen too." },
+        { "jp": "これ は わたし の ほん です。どうぞ。", "romaji": "Kore wa watashi no hon desu. Dōzo.", "es": "Este es mi libro. Adelante (palabra nueva: どうぞ = adelante/toma).", "en": "This is my book. Here you go (new: dōzo)." }
+      ]
+    },
+    {
+      "id": "m1_st2",
+      "reqLesson": "m1_g8",
+      "title": "☕ Mes 1 • En el Café (i+1)",
+      "level": "Mes 1 • Nuevo: いくら (¿cuánto cuesta?)",
+      "lines": [
+        { "jp": "すみません、この コーヒー は いくら です か。", "romaji": "Sumimasen, kono kōhī wa ikura desu ka.", "es": "Disculpe, ¿cuánto cuesta este café? (nueva: いくら = cuánto).", "en": "Excuse me, how much is this coffee? (new: ikura)." },
+        { "jp": "それ は ひゃくえん です。", "romaji": "Sore wa hyakuen desu.", "es": "Ese cuesta 100 yenes.", "en": "That is 100 yen." },
+        { "jp": "わたし は コーヒー を ふたつ ください。", "romaji": "Watashi wa kōhī o futatsu kudasai.", "es": "Deme dos cafés por favor.", "en": "Two coffees please." },
+        { "jp": "カフェ に ともだち が います。カフェ で コーヒー を のみます。", "romaji": "Kafe ni tomodachi ga imasu. Kafe de kōhī o nomimasu.", "es": "Mi amigo está en el café. Tomo café en el café.", "en": "My friend is at the cafe. I drink coffee at the cafe." }
+      ]
+    }
+  ]
+}
